@@ -12,6 +12,7 @@ Anggota 1: Anisa Khaynun Najwa (23031554007)
 Anggota 2: Marshanda Claudia Iswahyono (23031554014)
 
 Anggota 3: Danisa Ariatna Putri (23031554048)
+
 ---
 
 ## Deskripsi Proyek
